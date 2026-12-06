@@ -6,3 +6,35 @@ __pycache__/
 server/data/
 server/tekken.db*
 server/secret.key
+# local inputs, tools, keys and build output (see BUILDING.md)
+/game/
+/toolchain/
+/signing/
+/releases/
+*.idsig
+*.so
+*.o
+*.dex
+*.class
+*.dll
+*.exe
+*.pdb
+*.zip
+*.jks
+*.keystore
+/client/build/
+/port64/bcrecomp/gen/
+/port64/scripts/natives/
+/port64/scripts/cri_emu/hle/cri_hle_gen.c
+/port64/scripts/cri_emu/shim/cri_arm32.bin
+/port64/scripts/cri_emu/out/
+/port64/unity/*/Library/
+/port64/unity/*/Temp/
+/port64/unity/*/obj/
+/port64/unity/export*/
+/port64/unity/data*/
+/port64/unity/perf*/
+/port64/unity/New Unity Project/Assets/Plugins/Game/*.dll
+/port64/armhost/bcemu/build-work/
+/port64/armhost/bcemu/out/
+/port64/armhost/third_party/

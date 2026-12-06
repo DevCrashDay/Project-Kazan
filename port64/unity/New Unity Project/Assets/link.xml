@@ -1,0 +1,20 @@
+<linker>
+  <assembly fullname="Assembly-CSharp" preserve="all"/>
+  <assembly fullname="Assembly-CSharp-firstpass" preserve="all"/>
+  <assembly fullname="Assembly-UnityScript" preserve="all"/>
+  <assembly fullname="BattleCoreCL" preserve="all"/>
+  <assembly fullname="TekkenOffline" preserve="all"/>
+  <assembly fullname="TekkenOnline" preserve="all"/>
+  <assembly fullname="TekkenPerf" preserve="all"/>
+  <assembly fullname="Unity.Tasks" preserve="all"/>
+  <assembly fullname="Unity.Compat" preserve="all"/>
+  <assembly fullname="Google.MiniJson" preserve="all"/>
+  <assembly fullname="NCalc" preserve="all"/>
+  <assembly fullname="RTL" preserve="all"/>
+  <assembly fullname="Security" preserve="all"/>
+  <!-- port64: reached via reflection (TypeDescriptor, Activator, Json.NET, NodeCanvas, PlayFab) -->
+  <assembly fullname="System">
+    <type fullname="System.ComponentModel.*Converter" preserve="all"/>
+    <type fullname="System.ComponentModel.TypeDescriptor" preserve="all"/>
+  </assembly>
+</linker>

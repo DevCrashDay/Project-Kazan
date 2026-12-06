@@ -1,0 +1,1584 @@
+[
+  {
+    "managed": "Create",
+    "entry": "BattleCoreEngineCreate",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "Delete",
+    "entry": "BattleCoreEngineDelete",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "GetCameraInfo",
+    "entry": "BattleCoreEngineGetCameraInfo",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "Vector&",
+      "Quaternion&",
+      "float&"
+    ],
+    "nparams": 3
+  },
+  {
+    "managed": "GetMyPlayerNo",
+    "entry": "BattleCoreEngineGetMyPlayerNo",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "GetTickTime",
+    "entry": "BattleCoreEngineGetTickTime",
+    "lib": "BattleCore",
+    "ret": "float",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "GetUsedMemorySize",
+    "entry": "BattleCoreEngineGetUsedMemorySize",
+    "lib": "BattleCore",
+    "ret": "ulong",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "IsExist_cpp",
+    "entry": "BattleCoreEngineIsExist",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "IsSequenceEnd_cpp",
+    "entry": "BattleCoreEngineIsSequenceEnd",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "LockSharedMemory",
+    "entry": "BattleCoreEngineLockSharedMemory",
+    "lib": "BattleCore",
+    "ret": "IntPtr",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "SendEvent",
+    "entry": "BattleCoreEngineSendEvent",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "Type",
+      "IntPtr",
+      "uint"
+    ],
+    "nparams": 3
+  },
+  {
+    "managed": "SetFrameExecModeExternal",
+    "entry": "BattleCoreEngineSetFrameExecModeExternal",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "SetFrameExecModeInternal",
+    "entry": "BattleCoreEngineSetFrameExecModeInternal",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "SetFrameRate",
+    "entry": "BattleCoreEngineSetFrameRate",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "float"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "SetGameMode",
+    "entry": "BattleCoreEngineSetGameMode",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "GameMode"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "SetResolution",
+    "entry": "BattleCoreEngineSetResolution",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "int",
+      "int"
+    ],
+    "nparams": 2
+  },
+  {
+    "managed": "Tick_cpp",
+    "entry": "BattleCoreEngineTick",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [
+      "float",
+      "int"
+    ],
+    "nparams": 2
+  },
+  {
+    "managed": "UnlockSharedMemory",
+    "entry": "BattleCoreEngineUnlockSharedMemory",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "GetLoadResourceRequest",
+    "entry": "BattleCoreExtInterface_GetLoadResourceRequest",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [
+      "int&",
+      "IntPtr&",
+      "int&"
+    ],
+    "nparams": 3
+  },
+  {
+    "managed": "SetLoadResourceResult",
+    "entry": "BattleCoreExtInterface_SetLoadResourceResult",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "int",
+      "bool",
+      "byte[]",
+      "uint"
+    ],
+    "nparams": 4
+  },
+  {
+    "managed": "StopLoadResourceRequest",
+    "entry": "BattleCoreExtInterface_StopLoadResourceRequest",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "Bluetooth_AcceptInvitation",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_AcceptInvitation",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "Bluetooth_Cancel",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_Cancel",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "Bluetooth_CheckAuth",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_CheckAuth",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "Bluetooth_CheckUser",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_CheckUser",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "Bluetooth_Cleanup",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_Cleanup",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "Bluetooth_DenayInvitation",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_DenayInvitation",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "Bluetooth_Disconnect",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_Disconnect",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "Bluetooth_GetChildDeviceList",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_GetChildDeviceList",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "Bluetooth_GetDebugString",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_GetDebugString",
+    "lib": "BattleCore",
+    "ret": "IntPtr",
+    "params": [
+      "int",
+      "int&"
+    ],
+    "nparams": 2
+  },
+  {
+    "managed": "Bluetooth_GetDeviceInfo",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_GetDeviceInfo",
+    "lib": "BattleCore",
+    "ret": "IntPtr",
+    "params": [
+      "int",
+      "int&"
+    ],
+    "nparams": 2
+  },
+  {
+    "managed": "Bluetooth_GetDeviceInfoNum",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_GetDeviceInfoNum",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "Bluetooth_GetPacket",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_GetPacket",
+    "lib": "BattleCore",
+    "ret": "IntPtr",
+    "params": [
+      "int&",
+      "int&"
+    ],
+    "nparams": 2
+  },
+  {
+    "managed": "Bluetooth_GetStageId",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_GetStageId",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "Bluetooth_Initialize",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_Initialize",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "Bluetooth_IsAuthCleared",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_IsAuthCleared",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "Bluetooth_IsConnected",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_IsConnected",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "Bluetooth_IsHost",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_IsHost",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "Bluetooth_IsRematch",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_IsRematch",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "Bluetooth_IsServerAuthCleared",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_IsServerAuthCleared",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "Bluetooth_OnErrorDialogClicked",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_OnErrorDialogClicked",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "Bluetooth_OnRematchEndClicked",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_OnRematchEndClicked",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "Bluetooth_ResetUserCheck",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_ResetUserCheck",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "Bluetooth_Search",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_Search",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "Bluetooth_SendInvitationToChild",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_SendInvitationToChild",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "Bluetooth_SendMenuFightClickPacket",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_SendMenuFightClickPacket",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "Bluetooth_SendPacket",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_SendPacket",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "IntPtr",
+      "int"
+    ],
+    "nparams": 2
+  },
+  {
+    "managed": "Bluetooth_SendRematch",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_SendRematch",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "Bluetooth_SendUserCheckPacket",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_SendUserCheckPacket",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "Bluetooth_SetDelayFrame",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_SetDelayFrame",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "Bluetooth_SetDisplayName",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_SetDisplayName",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "IntPtr",
+      "int"
+    ],
+    "nparams": 2
+  },
+  {
+    "managed": "Bluetooth_SetMaxReservedFrames",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_SetMaxReservedFrames",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "Bluetooth_SetRoomIndex",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_SetRoomIndex",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "Bluetooth_SetVersion",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_SetVersion",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "IntPtr"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "Bluetooth_StartClient",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_StartClient",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "Bluetooth_StartServer",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_StartServer",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "Bluetooth_StopBrowsing",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_StopBrowsing",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "Bluetooth_Update",
+    "entry": "BattleCoreGameInfoInterface_Bluetooth_Update",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "CpuAI_SetupAcitonDB",
+    "entry": "BattleCoreGameInfoInterface_CpuAI_SetupActionDB",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "ActionData[]",
+      "int"
+    ],
+    "nparams": 2
+  },
+  {
+    "managed": "CpuAI_SetupCharacterDB",
+    "entry": "BattleCoreGameInfoInterface_CpuAI_SetupCharacterDB",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "CpuAICharacterData[]",
+      "int"
+    ],
+    "nparams": 2
+  },
+  {
+    "managed": "CpuAI_SetupCommandDB",
+    "entry": "BattleCoreGameInfoInterface_CpuAI_SetupCommandDB",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "CommandData[]",
+      "int"
+    ],
+    "nparams": 2
+  },
+  {
+    "managed": "CpuAI_SetupCpuAIInfo",
+    "entry": "BattleCoreGameInfoInterface_CpuAI_SetupCpuAIInfo",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "CpuAIInfo&"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "CpuAI_SetupCpuAIManagementDB",
+    "entry": "BattleCoreGameInfoInterface_CpuAI_SetupCpuAIManagementDB",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "CpuAIManagementData[]",
+      "int"
+    ],
+    "nparams": 2
+  },
+  {
+    "managed": "GLES_GetExtensions",
+    "entry": "BattleCoreGameInfoInterface_GLES_GetExtensions",
+    "lib": "BattleCore",
+    "ret": "IntPtr",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "GLES_GetRenderer",
+    "entry": "BattleCoreGameInfoInterface_GLES_GetRenderer",
+    "lib": "BattleCore",
+    "ret": "IntPtr",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "GLES_GetVendor",
+    "entry": "BattleCoreGameInfoInterface_GLES_GetVendor",
+    "lib": "BattleCore",
+    "ret": "IntPtr",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "GLES_GetVersion",
+    "entry": "BattleCoreGameInfoInterface_GLES_GetVersion",
+    "lib": "BattleCore",
+    "ret": "IntPtr",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "GLES_RegisterEventFunc",
+    "entry": "BattleCoreGameInfoInterface_GLES_RegisterEventFunc",
+    "lib": "BattleCore",
+    "ret": "IntPtr",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "Bluetooth_SendPrefighterInfo",
+    "entry": "BattleCoreGameInfoInterface_SendPrefighterInfo",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "int",
+      "int",
+      "int",
+      "float",
+      "float",
+      "int",
+      "int[]"
+    ],
+    "nparams": 7
+  },
+  {
+    "managed": "SetDelegate_OnErrorDialogShown",
+    "entry": "BattleCoreGameInfoInterface_SetDelegate_OnErrorDialogShown",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "onErrorDialogShownDelegate"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "SetDelegate_OnInvitationReceived",
+    "entry": "BattleCoreGameInfoInterface_SetDelegate_OnInvitationReceived",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "onInvitationReceivedDelegate"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "SetDelegate_OnMenuFightClickedDelegate",
+    "entry": "BattleCoreGameInfoInterface_SetDelegate_OnMenuFightClickedDelegate",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "onMenuFightClickedDelegate"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "SetDelegate_OnPrefighterInfoReceivedDelegate",
+    "entry": "BattleCoreGameInfoInterface_SetDelegate_OnPrefighterInfoReceivedDelegate",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "onPrefighterInfoReceivedDelegate"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "SetDelegate_OnRematchDialogShownDelegate",
+    "entry": "BattleCoreGameInfoInterface_SetDelegate_OnRematchDialogShownDelegate",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "onRematchDialogShownDelegate"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "CanGamePause",
+    "entry": "BattleCoreGameInfoInterface_canGamePause",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "GetAndResetAnimationCameraTranslate",
+    "entry": "BattleCoreGameInfoInterface_getAndResetAnimationCameraTranslate",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "int",
+      "Vector&"
+    ],
+    "nparams": 2
+  },
+  {
+    "managed": "GetAnimationCameraInfo_cpp",
+    "entry": "BattleCoreGameInfoInterface_getAnimationCameraInfo",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "AnimationCameraInfo_internal&"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "GetBattleTime",
+    "entry": "BattleCoreGameInfoInterface_getBattleTime",
+    "lib": "BattleCore",
+    "ret": "float",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "GetGamePlayLog",
+    "entry": "BattleCoreGameInfoInterface_getGamePlayLog",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "GamePlayLog&"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "GetGameSpeed",
+    "entry": "BattleCoreGameInfoInterface_getGameSpeed",
+    "lib": "BattleCore",
+    "ret": "float",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "GetRoundNo",
+    "entry": "BattleCoreGameInfoInterface_getRoundNo",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "GetWinnerPlayerNo",
+    "entry": "BattleCoreGameInfoInterface_getWinnerPlayerNo",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "IsGamePaused",
+    "entry": "BattleCoreGameInfoInterface_isGamePaused",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "SetGameSpeed",
+    "entry": "BattleCoreGameInfoInterface_setGameSpeed",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "float"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "ChangeAI_cpp",
+    "entry": "BattleCorePlayerInterface_ChangeAI",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [
+      "int",
+      "int",
+      "int"
+    ],
+    "nparams": 3
+  },
+  {
+    "managed": "getActionPlaying",
+    "entry": "BattleCorePlayerInterface_GetActionPlaying",
+    "lib": "BattleCore",
+    "ret": "bool",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "GetBoneName_cpp",
+    "entry": "BattleCorePlayerInterface_GetBoneName",
+    "lib": "BattleCore",
+    "ret": "IntPtr",
+    "params": [
+      "int",
+      "int"
+    ],
+    "nparams": 2
+  },
+  {
+    "managed": "getBuffInfo_cpp",
+    "entry": "BattleCorePlayerInterface_GetBuffInfo",
+    "lib": "BattleCore",
+    "ret": "IntPtr",
+    "params": [
+      "int",
+      "int"
+    ],
+    "nparams": 2
+  },
+  {
+    "managed": "GetChainNum_cpp",
+    "entry": "BattleCorePlayerInterface_GetChainNum",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "GetCharaVariation_cpp",
+    "entry": "BattleCorePlayerInterface_GetCharaVariation",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "GetCharacterAttribute_cpp",
+    "entry": "BattleCorePlayerInterface_GetCharacterAttribute",
+    "lib": "BattleCore",
+    "ret": "float",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "GetCharacterID_cpp",
+    "entry": "BattleCorePlayerInterface_GetCharacterID",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "GetCharacterMatrix_cpp",
+    "entry": "BattleCorePlayerInterface_GetCharacterMatrix",
+    "lib": "BattleCore",
+    "ret": "IntPtr",
+    "params": [
+      "int",
+      "int&"
+    ],
+    "nparams": 2
+  },
+  {
+    "managed": "GetCharacterTransform_cpp",
+    "entry": "BattleCorePlayerInterface_GetCharacterTransform",
+    "lib": "BattleCore",
+    "ret": "IntPtr",
+    "params": [
+      "int",
+      "int&"
+    ],
+    "nparams": 2
+  },
+  {
+    "managed": "GetComboNum_cpp",
+    "entry": "BattleCorePlayerInterface_GetComboNum",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "GetCounterCardIndex_cpp",
+    "entry": "BattleCorePlayerInterface_GetCounterCardIndex",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [
+      "int",
+      "int"
+    ],
+    "nparams": 2
+  },
+  {
+    "managed": "getCurrentAIGroupId",
+    "entry": "BattleCorePlayerInterface_GetCurrentAIGroupId",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "getCurrentActionGroupId",
+    "entry": "BattleCorePlayerInterface_GetCurrentActionGroupId",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "getCurrentCommandId",
+    "entry": "BattleCorePlayerInterface_GetCurrentCommandId",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [],
+    "nparams": 0
+  },
+  {
+    "managed": "GetDamageArray_cpp",
+    "entry": "BattleCorePlayerInterface_GetDamageArray",
+    "lib": "BattleCore",
+    "ret": "IntPtr",
+    "params": [
+      "int",
+      "int&"
+    ],
+    "nparams": 2
+  },
+  {
+    "managed": "GetEffectiveCardIndex_cpp",
+    "entry": "BattleCorePlayerInterface_GetEffectiveCardIndex",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "GetEffectiveCardIndexByWazaCardId_cpp",
+    "entry": "BattleCorePlayerInterface_GetEffectiveCardIndexByWazaCardId",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [
+      "int",
+      "int"
+    ],
+    "nparams": 2
+  },
+  {
+    "managed": "GetEffectiveCardIndexByWazaType_cpp",
+    "entry": "BattleCorePlayerInterface_GetEffectiveCardIndexByWazaType",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [
+      "int",
+      "int"
+    ],
+    "nparams": 2
+  },
+  {
+    "managed": "GetEffectiveCardNumByWazaCardId_cpp",
+    "entry": "BattleCorePlayerInterface_GetEffectiveCardNumByWazaCardId",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [
+      "int",
+      "int"
+    ],
+    "nparams": 2
+  },
+  {
+    "managed": "GetEffectiveCardNumByWazaType_cpp",
+    "entry": "BattleCorePlayerInterface_GetEffectiveCardNumByWazaType",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [
+      "int",
+      "int"
+    ],
+    "nparams": 2
+  },
+  {
+    "managed": "GetEnemyDistance_cpp",
+    "entry": "BattleCorePlayerInterface_GetEnemyDistance",
+    "lib": "BattleCore",
+    "ret": "float",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "GetFlagArray_cpp",
+    "entry": "BattleCorePlayerInterface_GetFlagArray",
+    "lib": "BattleCore",
+    "ret": "IntPtr",
+    "params": [
+      "int",
+      "int&"
+    ],
+    "nparams": 2
+  },
+  {
+    "managed": "GetFresnelColor_cpp",
+    "entry": "BattleCorePlayerInterface_GetFresnelColor",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "int",
+      "Color&"
+    ],
+    "nparams": 2
+  },
+  {
+    "managed": "GetHedronVisible_cpp",
+    "entry": "BattleCorePlayerInterface_GetHedronVisible",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "GetHitObjectInfo_cpp",
+    "entry": "BattleCorePlayerInterface_GetHitObjectInfo",
+    "lib": "BattleCore",
+    "ret": "IntPtr",
+    "params": [
+      "int",
+      "int&"
+    ],
+    "nparams": 2
+  },
+  {
+    "managed": "GetJuggleFrame_cpp",
+    "entry": "BattleCorePlayerInterface_GetJuggleFrame",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "GetKeyDumpData_cpp",
+    "entry": "BattleCorePlayerInterface_GetKeyDumpData",
+    "lib": "BattleCore",
+    "ret": "IntPtr",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "GetLevel_cpp",
+    "entry": "BattleCorePlayerInterface_GetLevel",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "GetLife_cpp",
+    "entry": "BattleCorePlayerInterface_GetLife",
+    "lib": "BattleCore",
+    "ret": "float",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "GetLifeExtra_cpp",
+    "entry": "BattleCorePlayerInterface_GetLifeExtra",
+    "lib": "BattleCore",
+    "ret": "float",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "GetLifeMax_cpp",
+    "entry": "BattleCorePlayerInterface_GetLifeMax",
+    "lib": "BattleCore",
+    "ret": "float",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "GetMatrixHierarchy_cpp",
+    "entry": "BattleCorePlayerInterface_GetMatrixHierarchy",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [
+      "int",
+      "int[]",
+      "int"
+    ],
+    "nparams": 3
+  },
+  {
+    "managed": "getModelFlag_cpp",
+    "entry": "BattleCorePlayerInterface_GetModelFlag",
+    "lib": "BattleCore",
+    "ret": "uint",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "GetModelVisible_cpp",
+    "entry": "BattleCorePlayerInterface_GetModelVisible",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "GetMotheadName_cpp",
+    "entry": "BattleCorePlayerInterface_GetMotheadName",
+    "lib": "BattleCore",
+    "ret": "IntPtr",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "GetMotheadNameList_cpp",
+    "entry": "BattleCorePlayerInterface_GetMotheadNameList",
+    "lib": "BattleCore",
+    "ret": "IntPtr",
+    "params": [
+      "int",
+      "int&"
+    ],
+    "nparams": 2
+  },
+  {
+    "managed": "GetPlayerDistanceLimit_cpp",
+    "entry": "BattleCorePlayerInterface_GetPlayerDistanceLimit",
+    "lib": "BattleCore",
+    "ret": "float",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "GetPlayerInfo_cpp",
+    "entry": "BattleCorePlayerInterface_GetPlayerInfo",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [
+      "int",
+      "PlayerInfo_internal&"
+    ],
+    "nparams": 2
+  },
+  {
+    "managed": "GetPlayerName_cpp",
+    "entry": "BattleCorePlayerInterface_GetPlayerName",
+    "lib": "BattleCore",
+    "ret": "IntPtr",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "GetRarity_cpp",
+    "entry": "BattleCorePlayerInterface_GetRarity",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "GetRecoveryFrame_cpp",
+    "entry": "BattleCorePlayerInterface_GetRecoveryFrame",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "getSCTraceInfo_cpp",
+    "entry": "BattleCorePlayerInterface_GetSCTraceInfo",
+    "lib": "BattleCore",
+    "ret": "IntPtr",
+    "params": [
+      "int",
+      "int"
+    ],
+    "nparams": 2
+  },
+  {
+    "managed": "getSkinnyScale_cpp",
+    "entry": "BattleCorePlayerInterface_GetSkinnyScale",
+    "lib": "BattleCore",
+    "ret": "float",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "GetSpecialAttackPoint_cpp",
+    "entry": "BattleCorePlayerInterface_GetSpecialAttackPoint",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "GetSpecialAttackPointMax_cpp",
+    "entry": "BattleCorePlayerInterface_GetSpecialAttackPointMax",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "GetUsableCardMax_cpp",
+    "entry": "BattleCorePlayerInterface_GetUsableCardMax",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "GetWallDistance_cpp",
+    "entry": "BattleCorePlayerInterface_GetWallDistance",
+    "lib": "BattleCore",
+    "ret": "float",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "GetWallLimitSize_cpp",
+    "entry": "BattleCorePlayerInterface_GetWallLimitSize",
+    "lib": "BattleCore",
+    "ret": "float",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "GetWazaCardArray_cpp",
+    "entry": "BattleCorePlayerInterface_GetWazaCardArray",
+    "lib": "BattleCore",
+    "ret": "IntPtr",
+    "params": [
+      "int",
+      "int&"
+    ],
+    "nparams": 2
+  },
+  {
+    "managed": "GetWazaCardInfo_cpp",
+    "entry": "BattleCorePlayerInterface_GetWazaCardInfo",
+    "lib": "BattleCore",
+    "ret": "IntPtr",
+    "params": [
+      "int",
+      "int"
+    ],
+    "nparams": 2
+  },
+  {
+    "managed": "GetWazaCardNum_cpp",
+    "entry": "BattleCorePlayerInterface_GetWazaCardNum",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "getWazaCardType",
+    "entry": "BattleCorePlayerInterface_GetWazaCardType",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "GetWazaRushNum_cpp",
+    "entry": "BattleCorePlayerInterface_GetWazaRushNum",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "GetWinRoundCount_cpp",
+    "entry": "BattleCorePlayerInterface_GetWinRoundCount",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "GetWinRoundCountMax_cpp",
+    "entry": "BattleCorePlayerInterface_GetWinRoundCountMax",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "IsCurrentAttackObjectNear_cpp",
+    "entry": "BattleCorePlayerInterface_IsCurrentAttackObjectNear",
+    "lib": "BattleCore",
+    "ret": "bool",
+    "params": [
+      "int",
+      "float",
+      "float"
+    ],
+    "nparams": 3
+  },
+  {
+    "managed": "IsRage_cpp",
+    "entry": "BattleCorePlayerInterface_IsRage",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "IsUsableCard_cpp",
+    "entry": "BattleCorePlayerInterface_IsUsableCard",
+    "lib": "BattleCore",
+    "ret": "bool",
+    "params": [
+      "int",
+      "int"
+    ],
+    "nparams": 2
+  },
+  {
+    "managed": "SetCpuPlayerInputValid_cpp",
+    "entry": "BattleCorePlayerInterface_SetCpuPlayerInputValid",
+    "lib": "BattleCore",
+    "ret": "int",
+    "params": [
+      "int",
+      "int"
+    ],
+    "nparams": 2
+  },
+  {
+    "managed": "SetHitObjectInfo_cpp",
+    "entry": "BattleCorePlayerInterface_SetHitObjectInfo",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "int",
+      "HitObjectInfo"
+    ],
+    "nparams": 2
+  },
+  {
+    "managed": "unregisterAllItems_cpp",
+    "entry": "BattleCorePlayerInterface_UnresiterAllItems",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "int"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "SetDisplayDebugStringFunc",
+    "entry": "Set_BattleCoreExtInterface_DisplayDebugString",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "DisplayDebugStringDelegate"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "SetDisplayDebugStringOneTimeFunc",
+    "entry": "Set_BattleCoreExtInterface_DisplayDebugStringOneTime",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "DisplayDebugStringOneTimeDelegate"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "SetDrawDebugBoxFunc",
+    "entry": "Set_BattleCoreExtInterface_DrawDebugBox",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "DrawBoxDelegate"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "SetDrawDebugCapsuleFunc",
+    "entry": "Set_BattleCoreExtInterface_DrawDebugCapsule",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "DrawCapsuleDelegate"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "SetDrawDebugCylinderFunc",
+    "entry": "Set_BattleCoreExtInterface_DrawDebugCylinder",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "DrawCylinderDelegate"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "SetDrawDebugLineFunc",
+    "entry": "Set_BattleCoreExtInterface_DrawDebugLine",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "DrawLineDelegate"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "SetDrawDebugSphereFunc",
+    "entry": "Set_BattleCoreExtInterface_DrawDebugSphere",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "DrawSphereDelegate"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "SetExecAfterFrameProc",
+    "entry": "Set_BattleCoreExtInterface_ExecAfterFrameProc",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "ExecAfterFrameProcDelegate"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "SetExecBeforeFrameProc",
+    "entry": "Set_BattleCoreExtInterface_ExecBeforeFrameProc",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "ExecBeforeFrameProcDelegate"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "SetFreeResourceMemoryFunc",
+    "entry": "Set_BattleCoreExtInterface_FreeMemory",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "FreeResourceMemoryDelegate"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "SetGetDebugInputFunc",
+    "entry": "Set_BattleCoreExtInterface_GetDebugInput",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "GetDebugInputDelegate"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "SetGetPlayerInputFunc",
+    "entry": "Set_BattleCoreExtInterface_GetPlayerInput",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "GetPlayerInputDelegate"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "SetLoadResourceFunc",
+    "entry": "Set_BattleCoreExtInterface_LoadResource",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "LoadResourceDelegate"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "SetOutputTTYFunc",
+    "entry": "Set_BattleCoreExtInterface_OutputTTY",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "OutputTTYDelegate"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "SetReleaseResourceFunc",
+    "entry": "Set_BattleCoreExtInterface_ReleaseResource",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "ReleaseResourceDelegate"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "SetRequestEventFunc",
+    "entry": "Set_BattleCoreExtInterface_RequestEvent",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "ReqeustEventDelegate"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "StartExtInterface",
+    "entry": "StartBattleCoreExtInterfaceWrapper",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [
+      "bool"
+    ],
+    "nparams": 1
+  },
+  {
+    "managed": "StopExtInterface",
+    "entry": "StopBattleCoreExtInterfaceWrapper",
+    "lib": "BattleCore",
+    "ret": "void",
+    "params": [],
+    "nparams": 0
+  }
+]

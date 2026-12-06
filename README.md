@@ -79,6 +79,12 @@ Tests: `cd server && python -m unittest discover -p "test_*.py"`.
 | `patcher/patch.bat` | Windows wrapper for the patcher |
 | `patcher/make_patch.py` | maintainers: builds a `.kzp` from the original and a release APK |
 | `server/` | the online server, its tests and deployment scripts |
+| `client/` | online client (`TekkenOnline.dll`), IL patchers, VS network plugin |
+| `port64/` | 64-bit (IL2CPP) port: Unity project, build pipeline, engine recompiler, CRI emulator shim |
+| `content/` | custom content pipeline (Summer Eliza) |
+
+How the release APK is built from the original, and how to make your own `.kzp`:
+[`BUILDING.md`](BUILDING.md).
 
 ### Patch format (`.kzp`)
 

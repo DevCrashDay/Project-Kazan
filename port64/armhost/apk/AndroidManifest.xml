@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.kzn.armhost"
+    android:versionCode="1"
+    android:versionName="1.0">
+
+    <!-- Round 138: the game's boot starts a local HTTP server
+         (TekkenOffline.Http.Start -> TcpListener). Without INTERNET every
+         socket() fails with EACCES, and ACCESS_NETWORK_STATE is what the
+         Unity/Mono network stack queries before it tries. Both are normal
+         permissions and are granted at install time. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- targetSdkVersion 28: the old Mono/Unity stack and
+         TelephonyManager.listen behave better there (round 137 logged
+         java.lang.SecurityException: listen with targetSdk 34). -->
+    <uses-sdk android:minSdkVersion="21" android:targetSdkVersion="28" />
+
+    <!-- Round 141: debuggable so a non-rooted phone can read the internal log
+         copy with `adb shell run-as com.kzn.armhost cat files/armhost.log`; the
+         external copy under Android/data needs no permission at all. -->
+    <application
+        android:label="armhost"
+        android:debuggable="true"
+        android:extractNativeLibs="true"
+        android:hasCode="true"
+        android:usesCleartextTraffic="true">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <!-- Its own process: the ARM translator can fault on the Unity path
+             without taking the engine probe down with it. -->
+        <activity
+            android:name=".UnityActivity"
+            android:process=":unity"
+            android:exported="true" />
+        <activity
+            android:name=".ProxyActivity"
+            android:process=":proxy"
+            android:exported="true" />
+    </application>
+</manifest>

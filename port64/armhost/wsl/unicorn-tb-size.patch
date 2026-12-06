@@ -1,0 +1,18 @@
+--- a/qemu/softmmu/vl.c
++++ b/qemu/softmmu/vl.c
+@@ -50,7 +50,13 @@
+     uc->target_page(uc);
+ 
+     /* Init tcg. use DEFAULT_CODE_GEN_BUFFER_SIZE. */
+-    uc->tcg_exec_init(uc, 0);
++    /* round 138: cap the per-engine TCG buffer (default 1 GiB is per
++       uc_engine, and this runtime has one engine per guest thread).
++       round 149: 32 MiB is too small for the Mono JIT burst at boot - one
++       uc_emu_start translated through it in 3.4 s, and Unicorn's *internal*
++       tb_flush() then zeroed the TB records of the chain that run was still
++       executing (signal 11 at 0x0, cpu_exec_arm+795). The mapping is lazy, so
++       only the pages actually translated become resident. */
++    uc->tcg_exec_init(uc, 256 * 1024 * 1024);
+ 
+     /* Init cpu. use default cpu_model. */
+     return uc->cpus_init(uc, NULL);

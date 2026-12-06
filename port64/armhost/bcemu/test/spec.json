@@ -1,0 +1,15 @@
+{
+  "functions": [
+    {"name": "BC_Inited", "ret": "i32", "params": []},
+    {"name": "BC_Scale", "ret": "f32", "params": ["f32", "f32"]},
+    {"name": "BC_Hyp", "ret": "f64", "params": ["f64", "f64"]},
+    {"name": "BC_Create", "ret": "i32", "params": ["i32"]},
+    {"name": "BC_Tick", "ret": "i32", "params": ["i32", "i32"]},
+    {"name": "BC_Snapshot", "ret": "i32", "params": [{"type": "out", "size": "p1 * 20"}, "i32"]},
+    {"name": "Java_com_ext_networkplugin_NetworkManager_sumBytes", "jni": true, "ret": "jint", "params": ["jobject"]},
+    {"name": "Java_com_ext_networkplugin_NetworkManager_reenter", "jni": true, "ret": "jint", "params": ["jint"]},
+    {"name": "Java_com_ext_networkplugin_NetworkManager_addOne", "jni": true, "ret": "jint", "params": ["jint"]},
+    {"name": "Java_com_ext_networkplugin_NetworkManager_nativeTick", "jni": true, "ret": "jint", "params": ["jint"],
+     "registered": {"class": "com.ext.networkplugin.NetworkManager", "method": "nativeTick", "sig": "(I)I"}}
+  ]
+}

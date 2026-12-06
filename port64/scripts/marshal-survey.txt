@@ -1,0 +1,113 @@
+== Assembly-CSharp BandaiNamco.BNSFight.BattleCoreMain::<SetupDelegates>m__3
+   ReadInt32(System.IntPtr)   <- IL_0050: ldarg.2
+   ReadInt32(System.IntPtr,System.Int32)   <- IL_0058: ldc.i4.8
+   ReadInt32(System.IntPtr,System.Int32)   <- IL_0066: ldc.i4.s 12
+   PtrToStructure(System.IntPtr,System.Type)   <- IL_009D: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+== Assembly-CSharp BandaiNamco.BNSFight.BattleCoreMain::<SetupDelegates>m__6
+   SizeOf(System.Type)   <- IL_0017: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+   ReadInt32(System.IntPtr)   <- IL_0027: ldarg.2
+== Assembly-CSharp BandaiNamco.BNSFight.BattleCoreMain::<SetupDelegates>m__7
+   SizeOf(System.Type)   <- IL_0017: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+   ReadInt32(System.IntPtr)   <- IL_0027: ldarg.2
+== Assembly-CSharp BandaiNamco.BNSFight.BattleCoreMain::<SetupDelegates>m__1B
+   ReadInt32(System.IntPtr)   <- IL_0000: ldarg.1
+== Assembly-CSharp BandaiNamco.BNSFight.BattleCoreMain::<SetupDelegates>m__1C
+   ReadIntPtr(System.IntPtr)   <- IL_0000: ldarg.2
+   PtrToStringAnsi(System.IntPtr)   <- IL_0001: call System.IntPtr System.Runtime.InteropServices.Marshal::ReadIntPtr(System.IntPtr)
+== Assembly-CSharp BandaiNamco.BNSFight.BCInterfaceUnity::<registerSystemEvent>m__0
+   ReadInt32(System.IntPtr)   <- IL_0000: ldarg.2
+== Assembly-CSharp BandaiNamco.BNSFight.BCInterfaceUnity::<registerSystemEvent>m__2
+   PtrToStructure(System.IntPtr,System.Type)   <- IL_0006: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+== Assembly-CSharp BandaiNamco.BNSFight.BCInterfaceUnity::<registerSystemEvent>m__7
+   ReadInt32(System.IntPtr)   <- IL_0000: ldarg.1
+== Assembly-CSharp BandaiNamco.BNSFight.BCInterfaceUnity::<registerSystemEvent>m__B
+   ReadInt32(System.IntPtr)   <- IL_0000: ldarg.1
+== Assembly-CSharp BandaiNamco.BNSFight.BCInterfaceUnity::<registerSystemEvent>m__C
+   ReadIntPtr(System.IntPtr)   <- IL_000A: ldarg.1
+   PtrToStringAnsi(System.IntPtr)   <- IL_000B: call System.IntPtr System.Runtime.InteropServices.Marshal::ReadIntPtr(System.IntPtr)
+== Assembly-CSharp BandaiNamco.BNSFight.BCInterfaceUnity::<registerSystemEvent>m__D
+   ReadIntPtr(System.IntPtr)   <- IL_000A: ldarg.1
+   PtrToStringAnsi(System.IntPtr)   <- IL_000B: call System.IntPtr System.Runtime.InteropServices.Marshal::ReadIntPtr(System.IntPtr)
+== Assembly-CSharp BandaiNamco.BNSFight.BCInterfaceUnity::<registerSystemEvent>m__F
+   ReadInt32(System.IntPtr)   <- IL_0018: ldarg.2
+== Assembly-CSharp BandaiNamco.BNSFight.BCInterfaceUnity::<registerSystemEvent>m__10
+   ReadInt32(System.IntPtr)   <- IL_0018: ldarg.2
+== Assembly-CSharp BandaiNamco.BNSFight.BCInterfaceUnity::<registerSystemEvent>m__11
+   ReadInt32(System.IntPtr)   <- IL_0018: ldarg.2
+== Assembly-CSharp BandaiNamco.BNSFight.BCInterfaceUnity::<registerSystemEvent>m__12
+   ReadInt32(System.IntPtr)   <- IL_0028: ldarg.2
+== Assembly-CSharp BandaiNamco.BNSFight.BCInterfaceUnity/<FileManager>c__Iterator0::MoveNext
+   PtrToStringAnsi(System.IntPtr)   <- IL_0156: ldfld System.IntPtr BandaiNamco.BNSFight.BCInterfaceUnity/<FileManager>c__Iterator0::<nameptr>__1
+== Assembly-CSharp BandaiNamco.BNSFight.GLESInfo/<GetStrings>c__Iterator0::MoveNext
+   PtrToStringAnsi(System.IntPtr)   <- IL_00D0: ldfld System.IntPtr BandaiNamco.BNSFight.GLESInfo/<GetStrings>c__Iterator0::<ptr>__0
+   PtrToStringAnsi(System.IntPtr)   <- IL_0106: ldfld System.IntPtr BandaiNamco.BNSFight.GLESInfo/<GetStrings>c__Iterator0::<ptr>__0
+   PtrToStringAnsi(System.IntPtr)   <- IL_013C: ldfld System.IntPtr BandaiNamco.BNSFight.GLESInfo/<GetStrings>c__Iterator0::<ptr>__0
+   PtrToStringAnsi(System.IntPtr)   <- IL_016C: ldfld System.IntPtr BandaiNamco.BNSFight.GLESInfo/<GetStrings>c__Iterator0::<ptr>__0
+== Assembly-CSharp BandaiNamco.BNSFight.IngameSubtitleManager::StartSubtitleDelegateFuncAppearance
+   SizeOf(System.Type)   <- IL_0017: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+   ReadInt32(System.IntPtr)   <- IL_0027: ldarg.2
+== Assembly-CSharp BandaiNamco.BNSFight.IngameSubtitleManager::StartSubtitleDelegateFuncWin
+   SizeOf(System.Type)   <- IL_0017: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+   ReadInt32(System.IntPtr)   <- IL_0027: ldarg.2
+== BattleCoreCL BandaiNamco.BattleCore.EngineEvent::SetPlayerCharacter
+   SizeOf(System.Type)   <- IL_00C1: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+   SizeOf(System.Type)   <- IL_00EA: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+== BattleCoreCL BandaiNamco.BattleCore.EngineEvent::PlayWaza
+   SizeOf(System.Object)   <- IL_0011: box BandaiNamco.BattleCore.EngineEvent/PlayWazaArg
+   SizeOf(System.Type)   <- IL_0035: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+== BattleCoreCL BandaiNamco.BattleCore.EngineEvent::PlayMothead
+   SizeOf(System.Object)   <- IL_0011: box BandaiNamco.BattleCore.EngineEvent/PlayMotheadArg
+   SizeOf(System.Type)   <- IL_0039: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+== BattleCoreCL BandaiNamco.BattleCore.EngineEvent::GetDebugOption
+   SizeOf(System.Type)   <- IL_0017: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+   SizeOf(System.Type)   <- IL_0054: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+== BattleCoreCL BandaiNamco.BattleCore.EngineEvent::SetDebugOption
+   SizeOf(System.Object)   <- IL_0021: box BandaiNamco.BattleCore.EngineEvent/SetDebugOptionDataArg
+== BattleCoreCL BandaiNamco.BattleCore.EngineEvent::RequestReloadMotHead
+   SizeOf(System.Object)   <- IL_0028: box BandaiNamco.BattleCore.EngineEvent/RequestReloadArg
+== BattleCoreCL BandaiNamco.BattleCore.EngineEvent::RequestReloadGameParameter
+   SizeOf(System.Object)   <- IL_0028: box BandaiNamco.BattleCore.EngineEvent/RequestReloadArg
+== BattleCoreCL BandaiNamco.BattleCore.EngineEvent::RequestReloadEventlist
+   SizeOf(System.Object)   <- IL_0028: box BandaiNamco.BattleCore.EngineEvent/RequestReloadArg
+== BattleCoreCL BandaiNamco.BattleCore.EngineEvent::RequestMotionViewer
+   SizeOf(System.Object)   <- IL_0000: ldarg.0
+   SizeOf(System.Type)   <- IL_001F: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+== BattleCoreCL BandaiNamco.BattleCore.EngineEvent::SetPosition
+   SizeOf(System.Object)   <- IL_0028: box BandaiNamco.BattleCore.EngineEvent/SetPositionArg
+== BattleCoreCL BandaiNamco.BattleCore.EngineEvent::RegisterWeaponTrace
+   SizeOf(System.Object)   <- IL_006A: box BandaiNamco.BattleCore.EngineEvent/RegisterWeaponTraceData
+   SizeOf(System.Object)   <- IL_008B: box BandaiNamco.BattleCore.EngineEvent/RegisterWeaponTraceData
+== BattleCoreCL BandaiNamco.BattleCore.GameInfoInterface::GetAnimationCameraInfo
+   PtrToStringAnsi(System.IntPtr)   <- IL_0028: ldfld System.IntPtr BandaiNamco.BattleCore.GameInfoInterface/AnimationCameraInfo_internal::animation_name
+== BattleCoreCL BandaiNamco.BattleCore.BattleCorePlayerInterface::getBoneName
+   PtrToStringAnsi(System.IntPtr)   <- IL_001A: ldloc.0
+== BattleCoreCL BandaiNamco.BattleCore.BattleCorePlayerInterface::getPlayerName
+   PtrToStringAnsi(System.IntPtr)   <- IL_0019: ldloc.0
+== BattleCoreCL BandaiNamco.BattleCore.BattleCorePlayerInterface::getWazaCardInfo
+   PtrToStructure(System.IntPtr,System.Object)   <- IL_0067: ldloc.3
+== BattleCoreCL BandaiNamco.BattleCore.BattleCorePlayerInterface::getWazaCardArray
+   PtrToStructure(System.IntPtr,System.Type)   <- IL_0030: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+   SizeOf(System.Type)   <- IL_004E: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+== BattleCoreCL BandaiNamco.BattleCore.BattleCorePlayerInterface::getBuffInfo
+   PtrToStructure(System.IntPtr,System.Object)   <- IL_005B: ldelem.ref
+== BattleCoreCL BandaiNamco.BattleCore.BattleCorePlayerInterface::getMotheadName
+   PtrToStringAnsi(System.IntPtr)   <- IL_0006: call System.IntPtr BandaiNamco.BattleCore.BattleCorePlayerInterface::GetMotheadName_cpp(System.Int32)
+== BattleCoreCL BandaiNamco.BattleCore.BattleCorePlayerInterface::getMotheadNameList
+   PtrToStringAnsi(System.IntPtr)   <- IL_0039: call System.IntPtr System.IntPtr::op_Explicit(System.Void*)
+== BattleCoreCL BandaiNamco.BattleCore.BattleCorePlayerInterface::getPlayerInfo
+   PtrToStringAnsi(System.IntPtr)   <- IL_0045: ldfld System.IntPtr BandaiNamco.BattleCore.BattleCorePlayerInterface/PlayerInfo_internal::hdr_rscname
+   PtrToStringAnsi(System.IntPtr)   <- IL_006F: ldfld System.IntPtr BandaiNamco.BattleCore.BattleCorePlayerInterface/PlayerInfo_internal::hdr_name
+   PtrToStringAnsi(System.IntPtr)   <- IL_00BD: ldfld System.IntPtr BandaiNamco.BattleCore.BattleCorePlayerInterface/PlayerInfo_internal::mot_name
+   PtrToStringAnsi(System.IntPtr)   <- IL_00FF: ldfld System.IntPtr BandaiNamco.BattleCore.BattleCorePlayerInterface/PlayerInfo_internal::hdr_reserve
+   PtrToStringAnsi(System.IntPtr)   <- IL_0171: ldfld System.IntPtr BandaiNamco.BattleCore.BattleCorePlayerInterface/PlayerInfo_internal::damage_adjust_str
+   PtrToStringAnsi(System.IntPtr)   <- IL_019B: ldfld System.IntPtr BandaiNamco.BattleCore.BattleCorePlayerInterface/PlayerInfo_internal::facial_mot_name
+   PtrToStringAnsi(System.IntPtr)   <- IL_01DD: ldfld System.IntPtr BandaiNamco.BattleCore.BattleCorePlayerInterface/PlayerInfo_internal::finger_mot_name_left
+   PtrToStringAnsi(System.IntPtr)   <- IL_021F: ldfld System.IntPtr BandaiNamco.BattleCore.BattleCorePlayerInterface/PlayerInfo_internal::finger_mot_name_right
+   PtrToStringAnsi(System.IntPtr)   <- IL_02A4: ldfld System.IntPtr BandaiNamco.BattleCore.BattleCorePlayerInterface/PlayerInfo_internal/MotHeadHistory::hdr_name
+   PtrToStringAnsi(System.IntPtr)   <- IL_039C: ldfld System.IntPtr BandaiNamco.BattleCore.BattleCorePlayerInterface/PlayerInfo_internal/FlagInfo::name
+   PtrToStringAnsi(System.IntPtr)   <- IL_0443: ldfld System.IntPtr BandaiNamco.BattleCore.BattleCorePlayerInterface/PlayerInfo_internal/ModeInfo::name
+   PtrToStringAnsi(System.IntPtr)   <- IL_047B: ldfld System.IntPtr BandaiNamco.BattleCore.BattleCorePlayerInterface/PlayerInfo_internal/ModeInfo::value
+   PtrToStringAnsi(System.IntPtr)   <- IL_0506: ldfld System.IntPtr BandaiNamco.BattleCore.BattleCorePlayerInterface/PlayerInfo_internal/IntInfo::name
+   PtrToStringAnsi(System.IntPtr)   <- IL_05AA: ldfld System.IntPtr BandaiNamco.BattleCore.BattleCorePlayerInterface/PlayerInfo_internal/FloatInfo::name
+== BattleCoreCL BandaiNamco.BattleCore.BattleCorePlayerInterface::getKeyDumpData
+   PtrToStringAnsi(System.IntPtr)   <- IL_0019: ldloc.0
