@@ -1,0 +1,54 @@
+# Rendered by deploy/linux/install.sh - do not edit the installed copy by hand,
+# change the template and re-run install.sh --force (or use a systemd drop-in).
+[Unit]
+Description=Tekken Mobile shared server
+Documentation=file://__PREFIX__/deploy/README.md
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=__USER__
+Group=__USER__
+WorkingDirectory=__DATA_DIR__
+Environment=PYTHONUNBUFFERED=1
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=TEKKEN_PORT=__PORT__
+Environment=TEKKEN_HOST=__HOST__
+# Optional per-host overrides, for example:
+#   TEKKEN_HOST=0.0.0.0     (direct public HTTP, no tunnel)
+#   TEKKEN_PORT=8080
+EnvironmentFile=-/etc/default/__SERVICE__
+
+ExecStart=__PYTHON__ -u __PREFIX__/server.py --host ${TEKKEN_HOST} --port ${TEKKEN_PORT} --trust-proxy --db __DATA_DIR__/tekken.db --secret __DATA_DIR__/secret.key --patch-base __DATA_DIR__/patch_base
+
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=25
+KillSignal=SIGTERM
+
+# The server writes only inside its data directory. Everything else is read-only.
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=__DATA_DIR__
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+ProtectKernelLogs=true
+ProtectHostname=true
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+RestrictNamespaces=true
+RestrictRealtime=true
+RestrictSUIDSGID=true
+LockPersonality=true
+MemoryDenyWriteExecute=true
+SystemCallFilter=@system-service
+SystemCallErrorNumber=EPERM
+LimitNOFILE=8192
+
+[Install]
+WantedBy=multi-user.target

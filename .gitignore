@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.apk
+*.kzp
+*.part
+server/data/
+server/tekken.db*
+server/secret.key

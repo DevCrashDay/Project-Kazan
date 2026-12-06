@@ -1,0 +1,23 @@
+# Cloudflare Tunnel configuration for the Tekken server.
+#
+# 1. cloudflared tunnel login
+# 2. cloudflared tunnel create tekken
+# 3. cloudflared tunnel route dns tekken tekken.example.com
+# 4. copy this file to /etc/cloudflared/config.yml and adjust tunnel name,
+#    credentials path and hostname
+# 5. sudo cloudflared service install && sudo systemctl enable --now cloudflared
+#
+# The origin is plain HTTP on purpose: the game's old Mono TLS stack cannot
+# speak modern HTTPS. Cloudflare terminates TLS for the public hostname.
+# The server binds 127.0.0.1, so nothing else is reachable from the internet.
+
+tunnel: tekken
+credentials-file: /etc/cloudflared/REPLACE-WITH-TUNNEL-ID.json
+
+ingress:
+  - hostname: tekken.example.com
+    service: http://127.0.0.1:17500
+    originRequest:
+      connectTimeout: 10s
+      noTLSVerify: false
+  - service: http_status:404
